@@ -37,3 +37,5 @@ socket.on('getRecipe', (response) => {
 // Emit signal to retrieve recipes from database
 socket.emit('getRecipe', {authorID: '1234'});
 ```
+
+For information on how each collection looks in the database, please refer to [[Database Models]].
