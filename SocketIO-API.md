@@ -2,7 +2,8 @@ There exists a basic API to create, read, and update a Recipe, Ingredient, Instr
 
 Here's how you use the getters and setters:
 
-=== Getters ===
+**Getters**
+
 |Signal|Arguments|Response|
 |---|---|---|
 |getRecipe|opts|{success: Boolean, message: String, recipes: Array}|
@@ -11,7 +12,8 @@ Here's how you use the getters and setters:
 |getMeasurement|opts|{success: Boolean, message: String, measurements: Array}|
 |getUser|opts|{success: Boolean, message: String, users: Array}|
 
-=== Setters ===
+**Setters**
+
 |Signal|Arguments|Response|
 |---|---|---|
 |saveRecipe|recipeObj|{success: Boolean, message: String, response: Array}|
