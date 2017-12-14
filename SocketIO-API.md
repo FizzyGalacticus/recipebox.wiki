@@ -22,7 +22,7 @@ Here's how you use the getters and setters:
 |saveMeasurement|measurementObj|{success: Boolean, message: String, response: Array}|
 |saveUser|userObj|{success: Boolean, message: String, response: Array}|
 
-**Example**
+## Example
 ```javascript
 // Init function to receive recipes
 socket.on('getRecipe', (response) => {
