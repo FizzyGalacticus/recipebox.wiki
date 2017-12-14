@@ -21,3 +21,19 @@ Here's how you use the getters and setters:
 |saveInstruction|instructionObj|{success: Boolean, message: String, response: Array}|
 |saveMeasurement|measurementObj|{success: Boolean, message: String, response: Array}|
 |saveUser|userObj|{success: Boolean, message: String, response: Array}|
+
+**Example**
+`
+// Init function to receive recipes
+socket.on('getRecipe', (response) => {
+    if(response.success) {
+        console.log(response.recipes) // Array of recipes for user with id '1234'
+    }
+    else {
+        console.log(\`Error - couldn't get recipes: ${response.message}\`);
+    }
+});
+
+// Emit signal to retrieve recipes from database
+socket.emit('getRecipe', {authorID: '1234'});
+`
