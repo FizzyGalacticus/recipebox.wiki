@@ -23,7 +23,7 @@ Here's how you use the getters and setters:
 |saveUser|userObj|{success: Boolean, message: String, response: Array}|
 
 **Example**
-`
+```javascript
 // Init function to receive recipes
 socket.on('getRecipe', (response) => {
     if(response.success) {
@@ -36,4 +36,4 @@ socket.on('getRecipe', (response) => {
 
 // Emit signal to retrieve recipes from database
 socket.emit('getRecipe', {authorID: '1234'});
-`
+```
