@@ -30,7 +30,7 @@ socket.on('getRecipe', (response) => {
         console.log(response.recipes) // Array of recipes for user with id '1234'
     }
     else {
-        console.log(\`Error - couldn't get recipes: ${response.message}\`);
+        console.log(`Error - couldn't get recipes: ${response.message}`);
     }
 });
 
